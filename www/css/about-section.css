@@ -1,0 +1,112 @@
+.about-hero-section {
+}
+.container {
+}
+.about-hero-section .about-hero-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 150px;
+  background: #212121;
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url("../images/background.webp") center/cover;
+  border-radius: 10px;
+  padding: 140px 100px;
+}
+.about-hero__title {
+  font-size: 68px;
+  font-weight: 700;
+  line-height: 1.2;
+  max-width: 140px;
+}
+.about-hero__title span {
+  color: #00b894;
+}
+.about-hero__text {
+  max-width: 640px;
+  font-size: 18px;
+  line-height: 1.6;
+  font-weight: 400;
+  color: #b2b2b2;
+}
+/* ======================values====================== */
+.about-values {
+}
+.container {
+}
+.about-values .about-values__container {
+}
+.about-values__title {
+}
+.about-values__list {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* flex-wrap: wrap; */
+  gap: 20px;
+}
+.about-values__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #212121;
+  padding: 35px;
+  padding-top: 25px;
+  gap: 25px;
+  width: 100%;
+  border-radius: 10px;
+}
+.about-values__svg {
+  background-color: #595959;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("../images/black_backgrounds_cover.webp") center/cover;
+  width: 100%;
+  padding: 40px 60px;
+  border-radius: 10px;
+  text-align: center;
+}
+.about-values__svg svg {
+  stroke: #00b894;
+  fill: #00b894;
+  transition: all 250ms;
+}
+.about-values__svg:hover svg {
+  transform: scale(1.3);
+}
+.about-values__content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 14px;
+}
+.about-values-content__title {
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+.about-values-content__text {
+  font-size: 16px;
+  line-height: 1.6;
+  font-weight: 400;
+  color: #b2b2b2;
+}
+/* ======================mission====================== */
+.about-mission-section {
+}
+.container {
+}
+.about-mission-section .about-mission-container {
+}
+.about-mission__title {
+}
+.about-mission__text {
+  background: #212121;
+  border-radius: 10px;
+  padding: 50px;
+  font-size: 16px;
+  line-height: 1.6;
+  font-weight: 400;
+  color: #b2b2b2;
+  text-align: center;
+}

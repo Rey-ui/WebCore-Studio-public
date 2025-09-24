@@ -1,0 +1,207 @@
+.portfolio-hero-section {
+}
+.container {
+}
+.portfolio-hero-section .portfolio-hero__container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  background: #212121;
+  border-radius: 10px;
+  padding: 120px 80px;
+}
+.portfolio-hero__title-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 20px;
+}
+.portfolio-hero__title {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.portfolio-hero__text {
+  font-size: 16px;
+  line-height: 1.6;
+  font-weight: 400;
+  color: #b2b2b2;
+}
+.portfolio-hero__list {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+.portfolio-hero__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+.portfolio-hero-item__text {
+  font-size: 20px;
+  line-height: 1.6;
+  font-weight: 400;
+  color: #b2b2b2;
+}
+.portfolio-hero-item__text:first-child {
+  color: #eaeaea;
+  font-size: 24px;
+  line-height: 1.6;
+  font-weight: 700;
+}
+/* ======================partners====================== */
+.portfolio-partners-section {
+}
+.container {
+}
+.portfolio-partners__container {
+}
+.portfolio-partners__title {
+}
+.portfolio-partners__list {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  width: 100%;
+  border: 0.3px solid #b2b2b2;
+  padding: 50px 20px;
+  border-radius: 10px;
+}
+.portfolio-partners__item {
+}
+.portfolio-partners__link {
+}
+.portfolio-partners__link svg {
+  stroke: #eaeaea;
+  fill: #eaeaea;
+}
+/* ======================gallery====================== */
+.portfolio-gallery-section {
+}
+.container {
+}
+.portfolio-gallery__container {
+}
+.portfolio-gallery__title {
+  margin-bottom: 45px !important;
+}
+.portfolio-gallery__list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  width: 100%;
+}
+.portfolio-gallery__item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 100%;
+  max-width: 960px;
+  min-height: 500px;
+  border: 0.3px solid #b2b2b2;
+  border-radius: 10px;
+}
+.portfolio-gallery-text__wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 15px;
+  background: #212121;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+  padding: 50px;
+}
+.portfolio-gallery-text__title {
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+.portfolio-gallery-text__text {
+  font-size: 16px;
+  line-height: 1.6;
+  font-weight: 400;
+  color: #b2b2b2;
+}
+.portfolio-gallery__image {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+/* ======================reviews====================== */
+.portfolio-reviews-section {
+}
+.container {
+}
+.portfolio-reviews__container {
+}
+.portfolio-reviews__title {
+}
+.portfolio-reviews__list {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+}
+.portfolio-reviews__item {
+  background: #212121;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  justify-content: center;
+  gap: 15px;
+}
+.portfolio-reviews__user {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.portfolio-reviews__svg-wrap {
+  background-color: #b2b2b2;
+  border-radius: 100%;
+  padding: 12px;
+}
+.portfolio-reviews__svg-wrap svg {
+  display: block;
+  stroke: #00b894;
+  fill: #00b894;
+}
+.portfolio-reviews__user-name {
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+.portfolio-reviews__user-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 10px;
+}
+.portfolio-reviews__svg {
+}
+.portfolio-reviews__svg svg {
+  stroke: #ffeaa7;
+  fill: #ffeaa7;
+}
+.portfolio-reviews__text {
+  font-size: 16px;
+  line-height: 1.6;
+  font-weight: 400;
+  color: #b2b2b2;
+}

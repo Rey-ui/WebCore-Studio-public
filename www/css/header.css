@@ -1,0 +1,56 @@
+.header .header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #212121;
+  margin-top: 20px;
+  padding: 30px;
+  border-radius: 10px;
+}
+.header-logo {
+  font-size: 24px;
+  font-weight: 700;
+  color: #fff;
+  text-decoration: none;
+  transition: all 250ms;
+}
+.header-logo:hover span {
+  color: #fff;
+}
+
+.header-logo:hover {
+  color: #00b894;
+}
+.header-logo span {
+  color: #00b894;
+}
+.header-nav {
+}
+.header-list {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+.header-list__item {
+}
+.header-list__link {
+  color: #fff;
+  font-size: 18px;
+  font-weight: 500;
+
+  transition: all 250ms;
+}
+.header-list__link:hover,
+.header-list__link:focus {
+  color: #00b894;
+}
+.header-list__link:hover,
+.header-list__link:focus {
+  color: #00b894;
+}
+.active {
+  color: #00b894;
+  border-bottom: 2px solid #00b894;
+  padding-bottom: 4px;
+}

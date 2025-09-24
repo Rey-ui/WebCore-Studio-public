@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <title>WebCore</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header-container">
+        <a href="#" class="header-logo">Web<span>Core</span></a>
+        <nav class="header-nav">
+          <ul class="header-list">
+            <li class="header-list__item">
+              <a href="./index.html" class="header-list__link active">Home</a>
+            </li>
+            <li class="header-list__item">
+              <a href="./links/about.html" class="header-list__link"
+                >About Us</a
+              >
+            </li>
+            <li class="header-list__item">
+              <a href="./links/services.html" class="header-list__link"
+                >Services</a
+              >
+            </li>
+            <li class="header-list__item">
+              <a href="./links/portfolio.html" class="header-list__link"
+                >Portfolio</a
+              >
+            </li>
+            <li class="header-list__item">
+              <a href="./links/contacts.html" class="header-list__link"
+                >Contacts</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main class="main-index">
+      <section class="home-hero-section">
+        <div class="container home-hero-container">
+          <div class="home-hero__content">
+            <div class="home-hero__description">
+              <h1 class="home-hero__title">
+                We build modern <span>websites</span> for your business
+              </h1>
+              <p class="home-hero__text">
+                WebCore Studio creates stylish, responsive and user-friendly
+                websites to help your brand grow online.
+              </p>
+            </div>
+            <div class="home-hero__buttons">
+              <button class="home-hero__btn home-hero__btn1">
+                Get Started
+              </button>
+              <a
+                href="./links/portfolio.html"
+                class="home-hero__btn home-hero__btn2"
+              >
+                <span>View Portfolio</span>
+                <svg class="home-hero__svg" width="22" height="12">
+                  <use
+                    href="./images/svg/symbol-defs.svg#icon-arrow-right2"
+                  ></use>
+                </svg>
+              </a>
+            </div>
+          </div>
+          <img
+            src="./images/desktop-smartphone-app-development_23-2148683810.jpg"
+            alt="development"
+            class="home-hero__image"
+          />
+        </div>
+      </section>
+      <section class="home-services">
+        <div class="container home-services-container">
+          <h2 class="home-services__title">Our Services</h2>
+          <ul class="home-services__list">
+            <li class="home-services__item">
+              <div class="home-services__svg">
+                <svg width="55" height="55">
+                  <use href="./images/svg/symbol-defs.svg#icon-display"></use>
+                </svg>
+              </div>
+              <div class="home-services__content-wrap">
+                <div class="home-services__content">
+                  <h3 class="home-services__content-title">Web Development</h3>
+                  <p class="home-services__content-text">
+                    We create modern and fast websites with an emphasis on
+                    performance and usability.
+                  </p>
+                </div>
+                <a
+                  href="./links/services.html"
+                  class="home-services__content-link"
+                  >Read more</a
+                >
+              </div>
+            </li>
+            <li class="home-services__item">
+              <div class="home-services__svg">
+                <svg width="55" height="55">
+                  <use
+                    href="./images/svg/symbol-defs.svg#icon-paint-format"
+                  ></use>
+                </svg>
+              </div>
+              <div class="home-services__content-wrap">
+                <div class="home-services__content">
+                  <h3 class="home-services__content-title">UI/UX Design</h3>
+                  <p class="home-services__content-text">
+                    We develop interfaces that combine aesthetics and user
+                    convenience.
+                  </p>
+                </div>
+                <a
+                  href="./links/services.html"
+                  class="home-services__content-link"
+                  >Read more</a
+                >
+              </div>
+            </li>
+            <li class="home-services__item">
+              <div class="home-services__svg">
+                <svg width="55" height="55">
+                  <use
+                    href="./images/svg/symbol-defs.svg#icon-stats-bars"
+                  ></use>
+                </svg>
+              </div>
+              <div class="home-services__content-wrap">
+                <div class="home-services__content">
+                  <h3 class="home-services__content-title">SEO Optimization</h3>
+                  <p class="home-services__content-text">
+                    We optimize websites for search engines to increase
+                    visibility and traffic.
+                  </p>
+                </div>
+                <a
+                  href="./links/services.html"
+                  class="home-services__content-link"
+                  >Read more</a
+                >
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="home-contact">
+        <div class="container home-contact-container">
+          <h2 class="home-contact__title">Contact Us</h2>
+          <div class="home-contact-content__wrap">
+            <form action="" class="home-contact-form">
+              <div class="home-contact-form__content">
+                <h3 class="home-contact-form__title">You can contact us</h3>
+                <p class="home-contact-text">
+                  Let’s bring your ideas to life. Get in touch and start your
+                  project today.
+                </p>
+              </div>
+              <div class="home-contact-form__inputs">
+                <input
+                  class="home-contact-form__input"
+                  type="email"
+                  placeholder="Enter email"
+                />
+                <textarea
+                  class="home-contact-form__textarea"
+                  name="textarea"
+                  placeholder="Enter text"
+                ></textarea>
+              </div>
+              <button class="home-contact-form__btn" type="submit">
+                Submit
+              </button>
+            </form>
+            <img
+              src="./images/phone-book-line-icon-contact-600nw-1602715618.webp"
+              alt="phone-book"
+              class="home-contact-image"
+            />
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container footer-container">
+        <a href="#" class="header-logo">Web<span>Core</span></a>
+        <p class="footer-text">© 2025 WebCore Studio. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
